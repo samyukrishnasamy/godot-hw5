@@ -1,8 +1,14 @@
-[gd_scene load_steps=2 format=3 uid="uid://dmkw545cg86rh"]
+[gd_scene load_steps=3 format=3 uid="uid://dmkw545cg86rh"]
 
 [ext_resource type="PackedScene" uid="uid://b5e5nctd75wv1" path="res://Player/player.tscn" id="1_rupst"]
+[ext_resource type="Texture2D" uid="uid://c2ovkrkiohfph" path="res://Background/clouds.jpg" id="1_wt17y"]
 
 [node name="Playground" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(577.99994, 322.99997)
+scale = Vector2(1.7978226, 1.7944442)
+texture = ExtResource("1_wt17y")
 
 [node name="Player" parent="." instance=ExtResource("1_rupst")]
 position = Vector2(289, 532)
